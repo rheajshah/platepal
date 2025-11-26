@@ -1,0 +1,186 @@
+[
+  {
+    "id": "cf_001",
+    "name": "Chicken Madeira",
+    "description": "Saut\u00e9ed chicken breast topped with fresh asparagus and melted mozzarella, covered with mushroom Madeira sauce and served with mashed potatoes.",
+    "tags": [
+      "savory",
+      "comfort",
+      "chicken",
+      "creamy"
+    ],
+    "dietary_info": {
+      "vegetarian": false,
+      "vegan": false,
+      "gluten_free": false,
+      "dairy_free": false
+    },
+    "calories": 1210,
+    "image_s3_path": "s3://platepal/menu/images/cf_001.jpg"
+  },
+  {
+    "id": "cf_002",
+    "name": "Cajun Jambalaya Pasta",
+    "description": "Shrimp and chicken saut\u00e9ed with onions, tomatoes, and peppers in a spicy Cajun cream sauce over fresh linguine.",
+    "tags": [
+      "spicy",
+      "seafood",
+      "pasta",
+      "creamy"
+    ],
+    "dietary_info": {
+      "vegetarian": false,
+      "vegan": false,
+      "gluten_free": false,
+      "dairy_free": false
+    },
+    "calories": 1250,
+    "image_s3_path": "s3://platepal/menu/images/cf_002.jpg"
+  },
+  {
+    "id": "cf_003",
+    "name": "Avocado Egg Rolls",
+    "description": "Crisp egg rolls filled with avocado, sun-dried tomatoes, red onion, and cilantro. Served with a tamarind-cashew dipping sauce.",
+    "tags": [
+      "starter",
+      "vegetarian",
+      "crispy"
+    ],
+    "dietary_info": {
+      "vegetarian": true,
+      "vegan": false,
+      "gluten_free": false,
+      "dairy_free": false
+    },
+    "calories": 930,
+    "image_s3_path": "s3://platepal/menu/images/cf_003.jpg"
+  },
+  {
+    "id": "cf_004",
+    "name": "Fresh Strawberry Cheesecake",
+    "description": "The original creamy cheesecake topped with glazed fresh strawberries and whipped cream.",
+    "tags": [
+      "dessert",
+      "sweet",
+      "popular"
+    ],
+    "dietary_info": {
+      "vegetarian": true,
+      "vegan": false,
+      "gluten_free": false,
+      "dairy_free": false
+    },
+    "calories": 830,
+    "image_s3_path": "s3://platepal/menu/images/cf_004.jpg"
+  },
+  {
+    "id": "cf_005",
+    "name": "Impossible Burger",
+    "description": "A plant-based patty topped with lettuce, tomato, pickles, onion, and vegan mayo on a toasted bun.",
+    "tags": [
+      "vegan",
+      "burger",
+      "plant-based"
+    ],
+    "dietary_info": {
+      "vegetarian": true,
+      "vegan": true,
+      "gluten_free": false,
+      "dairy_free": true
+    },
+    "calories": 990,
+    "image_s3_path": "s3://platepal/menu/images/cf_005.jpg"
+  },
+  {
+    "id": "cf_006",
+    "name": "SkinnyLicious Chicken Pasta",
+    "description": "Chicken breasts, fresh vegetables, basil, and garlic in a light marinara sauce over whole wheat pasta.",
+    "tags": [
+      "light",
+      "healthy",
+      "pasta"
+    ],
+    "dietary_info": {
+      "vegetarian": false,
+      "vegan": false,
+      "gluten_free": false,
+      "dairy_free": true
+    },
+    "calories": 590,
+    "image_s3_path": "s3://platepal/menu/images/cf_006.jpg"
+  },
+  {
+    "id": "cf_007",
+    "name": "Thai Coconut Lime Chicken",
+    "description": "Chicken in a lightly spicy coconut lime sauce with vegetables, served over coconut rice.",
+    "tags": [
+      "asian",
+      "coconut",
+      "light-spicy"
+    ],
+    "dietary_info": {
+      "vegetarian": false,
+      "vegan": false,
+      "gluten_free": true,
+      "dairy_free": true
+    },
+    "calories": 1070,
+    "image_s3_path": "s3://platepal/menu/images/cf_007.jpg"
+  },
+  {
+    "id": "cf_008",
+    "name": "Vegan Cobb Salad",
+    "description": "Mixed greens with avocado, roasted beets, quinoa, tomatoes, almonds, and vegan dressing.",
+    "tags": [
+      "vegan",
+      "salad",
+      "light",
+      "healthy"
+    ],
+    "dietary_info": {
+      "vegetarian": true,
+      "vegan": true,
+      "gluten_free": true,
+      "dairy_free": true
+    },
+    "calories": 820,
+    "image_s3_path": "s3://platepal/menu/images/cf_008.jpg"
+  },
+  {
+    "id": "cf_009",
+    "name": "Orange Chicken",
+    "description": "Crispy chicken pieces tossed in a spicy-sweet orange sauce. Served with steamed rice and vegetables.",
+    "tags": [
+      "asian",
+      "fried",
+      "sweet",
+      "spicy"
+    ],
+    "dietary_info": {
+      "vegetarian": false,
+      "vegan": false,
+      "gluten_free": false,
+      "dairy_free": true
+    },
+    "calories": 1540,
+    "image_s3_path": "s3://platepal/menu/images/cf_009.jpg"
+  },
+  {
+    "id": "cf_010",
+    "name": "Four Cheese Pasta",
+    "description": "Penne pasta tossed with mozzarella, ricotta, Romano, and Parmesan cheeses in a marinara cream sauce.",
+    "tags": [
+      "pasta",
+      "cheesy",
+      "comfort"
+    ],
+    "dietary_info": {
+      "vegetarian": true,
+      "vegan": false,
+      "gluten_free": false,
+      "dairy_free": false
+    },
+    "calories": 1290,
+    "image_s3_path": "s3://platepal/menu/images/cf_010.jpg"
+  }
+]
